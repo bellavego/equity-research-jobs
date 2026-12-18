@@ -1,6 +1,6 @@
 # Equity Research Jobs
 
-**60 open roles at 32 employers** · updated December 17, 2026
+**60 open roles at 32 employers** · updated December 18, 2026
 
 Equity research associate and analyst roles at banks, brokers and independent research shops, read daily from each firm's own careers site.
 
@@ -102,6 +102,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [California Law Jobs](../../../california-law-jobs)
 - [Texas Law Jobs](../../../texas-law-jobs)
 - [Washington DC Law Jobs](../../../dc-law-jobs)
+- [Private Equity Jobs](../../../private-equity-jobs)
+- [Private Credit and Direct Lending Jobs](../../../private-credit-jobs)
+- [Sales and Trading Jobs](../../../sales-and-trading-jobs)
+- [In-House Legal and General Counsel Jobs](../../../in-house-legal-jobs)
+- [Entry-Level Legal Jobs](../../../entry-level-legal-jobs)
 - [Chicago Law Jobs](../../../chicago-law-jobs)
 
 ---
