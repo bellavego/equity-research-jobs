@@ -1,16 +1,16 @@
 # Equity Research Jobs
 
-**62 open roles at 30 employers** · updated December 21, 2026
+**61 open roles at 28 employers** · updated December 21, 2026
 
 Equity research associate and analyst roles at banks, brokers and independent research shops, read daily from each firm's own careers site.
 
 Every row is read from the employer's own careers site, not a repost aggregator, and tagged by class year and the experience the posting asks for. This list is generated from [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs), a finance and law job board. ⭐ Star the repo to keep it handy.
 
-**Most openings right now:** Citigroup (13), Piper Sandler (4), Barclays (3), Point72 (3), Morgan Stanley (3), William Blair (3), Columbia Threadneedle (2), Raymond James (2)
+**Most openings right now:** Citigroup (14), Piper Sandler (4), Barclays (3), Point72 (3), Morgan Stanley (3), William Blair (3), Columbia Threadneedle (2), Raymond James (2)
 
-**2 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
+**3 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
 
-Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
+**Get your 8 best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
 
 Quick answers with live counts: [who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
 
@@ -19,6 +19,7 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | Firm | Role | Location | Experience / class | Posted | Apply |
 |---|---|---|---|---|---|
 | *Members only* | Equity Research Analyst, Retail, Broadlines & Hardlines, Vice President | New York | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| *Members only* | Equity Research Associate - Machinery sector | New York | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | *Members only* | Analyst, Equity Research - Growth Investing | Newport Beach | 2+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Biopharmaceuticals VP | New York | 5+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/barclays-equity-research-biopharmaceuticals-vp-b28efe6?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Da Vinci Derivatives](https://www.bellavego.com/firms/da-vinci-derivatives?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Analyst | Miami | 3+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/da-vinci-derivatives-equity-analyst-e48d09d?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
@@ -65,11 +66,10 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Research Associate - Energy Sector | Chicago | 2+ yrs | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/william-blair-research-associate-energy-sector-ed7b615?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Analyst, MedTech & Medical Supplies, Vice President | New York | 5+ yrs | 2026-12-07 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-medtech-medical-supplies-vice-president-ea97bad?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Prudential Financial](https://www.bellavego.com/firms/prudential-financial?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | PGIM Quantitative Solutions, Equity Research Director | Newark | 5+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/prudential-financial-pgim-quantitative-solutions-equity-research-director-a3dc542?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| [PGIM](https://www.bellavego.com/firms/pgim?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | PGIM Quantitative Solutions, Equity Research Director | Newark | 5+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/pgim-pgim-quantitative-solutions-equity-research-director-9a42c1e?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Director, U.S. Equity Research Analyst: Digital Infrastructure & Data Centers | New York | 10+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/mufg-director-u-s-equity-research-analyst-digital-infrastructure-data-cente-34350fd?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [MUFG](https://www.bellavego.com/firms/mufg?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Director, U.S. Equity Research - Utilities & Energy | New York | 10+ yrs | 2026-12-03 | [Apply](https://www.bellavego.com/jobs/mufg-director-u-s-equity-research-utilities-energy-d44f464?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [KeyBanc Capital Markets](https://www.bellavego.com/firms/keybanc-capital-markets?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Associate Equity Research - Oil & Gas | New York | 5+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/keybanc-capital-markets-associate-equity-research-oil-gas-94a9358?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| Guidepoint | Sr Public Equity Analyst, Consumer Sector | New York | 10+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/guidepoint-sr-public-equity-analyst-consumer-sector-70f7d5a?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Guidepoint](https://www.bellavego.com/firms/guidepoint?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Sr Public Equity Analyst, Consumer Sector | New York | 10+ yrs | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/guidepoint-sr-public-equity-analyst-consumer-sector-70f7d5a?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Jefferies](https://www.bellavego.com/firms/jefferies/2028-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2028 Equity Research Summer Associate - New York | New York | 2028 Summer Intern | 2026-12-01 | [Apply](https://www.bellavego.com/jobs/jefferies-2028-equity-research-summer-associate-new-york-3e4f664?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Senior Research Associate - U.S. Growth & Core (Generalist) | Chicago | 3+ yrs | 2026-11-30 | [Apply](https://www.bellavego.com/jobs/william-blair-senior-research-associate-u-s-growth-core-generalist-acca0f0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Voya Financial](https://www.bellavego.com/firms/voya-financial?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | IM Entry Level Analyst Program - Equity Research Associate | New York | 2026 FT Grad | 2026-11-30 | [Apply](https://www.bellavego.com/jobs/voya-financial-im-entry-level-analyst-program-equity-research-associate-5ad48c6?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
@@ -77,13 +77,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 | [Stifel](https://www.bellavego.com/firms/stifel?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Research Associate I - Energy | New York | 2+ yrs | 2026-11-24 | [Apply](https://www.bellavego.com/jobs/stifel-research-associate-i-energy-6814f71?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Barclays](https://www.bellavego.com/firms/barclays/2028-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Analyst Summer Internship Program 2028 New York | New York | 2028 Summer Intern | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/barclays-equity-research-analyst-summer-internship-program-2028-new-york-996480b?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [William Blair](https://www.bellavego.com/firms/william-blair?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Research Associate - Energy and Power Technologies | Boston | 2+ yrs | 2026-11-23 | [Apply](https://www.bellavego.com/jobs/william-blair-research-associate-energy-and-power-technologies-a5b59ba?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| [RBC Capital Markets](https://www.bellavego.com/firms/rbc-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2028 Global Markets Summer Associate, Equity Research | New York | 2028 Summer Intern | 2026-11-21 | [Apply](https://www.bellavego.com/jobs/rbc-capital-markets-2028-global-markets-summer-associate-equity-research-3dee0ef?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| [Evercore](https://www.bellavego.com/firms/evercore/2027-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2027 Equity Research Summer Associate - New York, NY | New York | 2027 Summer Intern | 2026-09-09 | [Apply](https://www.bellavego.com/jobs/evercore-2027-equity-research-summer-associate-new-york-ny-c6463c2?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [RBC Capital Markets](https://www.bellavego.com/firms/rbc-capital-markets/2028-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2028 Global Markets Summer Associate, Equity Research | New York | 2028 Summer Intern | 2026-11-22 | [Apply](https://www.bellavego.com/jobs/rbc-capital-markets-2028-global-markets-summer-associate-equity-research-3dee0ef?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Old Mission Capital](https://www.bellavego.com/firms/old-mission-capital/2027-full-time?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Fundamental Research Analyst - 2027 Graduate Program - (August Start) | Chicago | 2027 FT Grad | 2026-09-02 | [Apply](https://www.bellavego.com/jobs/old-mission-capital-fundamental-research-analyst-2027-graduate-program-august-start-b444469?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked daily.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
@@ -124,6 +123,12 @@ Track recruiting in your own Google Sheet: paste `=IMPORTDATA("https://www.bella
 - [Los Angeles Law Jobs](../../../los-angeles-law-jobs)
 - [Miami Law Jobs](../../../miami-law-jobs)
 - [San Francisco Finance Jobs](../../../san-francisco-finance-jobs)
+- [Summer 2028 Investment Banking Internships](../../../summer-2028-investment-banking-internships)
+- [Summer 2028 Finance Internships in New York](../../../summer-2028-finance-internships-nyc)
+- [Summer 2028 Finance Internships in Chicago](../../../summer-2028-finance-internships-chicago)
+- [Summer 2028 Finance Internships in California](../../../summer-2028-finance-internships-california)
+- [Venture Capital Jobs](../../../venture-capital-jobs)
+- [Restructuring and Distressed Jobs](../../../restructuring-distressed-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs). Spotted a wrong tag? Open an issue.
