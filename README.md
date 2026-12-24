@@ -1,6 +1,6 @@
 # Equity Research Jobs
 
-**96 open roles at 41 employers** · updated December 23, 2026
+**96 open roles at 41 employers** · updated December 24, 2026
 
 Equity research associate and analyst roles at banks, brokers and independent research shops, read daily from each firm's own careers site.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Citigroup (16), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4), Wolfe Research (3), Cleveland Research (3), Point72 (3)
 
-**14 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
+**9 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
 
 **Get the new roles that fit you by email, up to twice a day:** [start a 7-day free trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
 
@@ -38,11 +38,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Equity Research Associate | New York City | 2+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | *Members only* | Equity Analyst, Industrials & Utilities | Minneapolis +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | *Members only* | Equity Analyst, Energy & Materials | Minneapolis +more | 7+ yrs | 2026-12-22 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *Members only* | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago | 2027 Summer Intern | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=2027-summer/equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *Members only* | Equity Research Senior Associate, Biotechnology & Pharma | New York | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *Members only* | Equity Research Associate - Machinery sector | New York | 2+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *Members only* | Equity Research Analyst, Food Products & Producers | New York | 0-2 yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *Members only* | Equity Research Analyst, Retail, Broadlines & Hardlines, Vice President | New York | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?for=equity-research&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago | 2027 Summer Intern | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Senior Associate, Biotechnology & Pharma | New York | 3+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-senior-associate-biotechnology-pharma-525490f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Associate - Machinery sector | New York | 2+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-associate-machinery-sector-62c7fa0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Analyst, Food Products & Producers | New York | 0-2 yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-food-products-producers-b948804?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Analyst, Retail, Broadlines & Hardlines, Vice President | New York | 5+ yrs | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-retail-broadlines-hardlines-vice-president-86522d0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | Bessemer Trust (via Growth Equity Interview Guide) | Associate, Equity Analyst - Growth Investing | New York | 1+ yr | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/bessemer-trust-via-growth-equity-intervi-associate-equity-analyst-growth-investing-69f60d8?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | Strategic Global Advisors, LLC (via Growth Equity Interview Guide) | Analyst, Equity Research - Growth Investing | Newport Beach | 2+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/strategic-global-advisors-llc-via-growth-analyst-equity-research-growth-investing-5fd0c47?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | Da Vinci Derivatives | Equity Analyst | Miami | 3+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/da-vinci-derivatives-equity-analyst-e48d09d?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
@@ -128,7 +128,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## How this list works
 
-- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked three times a day.
+- Sources: each employer's own applicant tracking system (Workday, Greenhouse, Lever, Oracle, iCIMS and others), checked once a day.
 - Class year and experience come from the posting text itself ("2028 Summer Analyst", "0-2 years", "JD required").
 - Closed postings drop off on the next refresh.
 
