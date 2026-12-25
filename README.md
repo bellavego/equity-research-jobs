@@ -2,23 +2,21 @@
 
 Equity research associate and analyst roles at banks, brokers and independent research shops, read daily from each firm's own careers site.
 
-**94 open postings from 39 employers on our board** · updated December 24, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs)
-
-**9** were posted in the last 3 days. Those rows leave out the employer until the date shown, when they open to everyone. [Members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) see them now.
+**94 open postings from 39 employers on our board** · updated December 25, 2026, once a day · [search and filter them](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs)
 
 Jump to: [Closing soonest](#closing-soonest)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
-| *New* | Equity Research Senior Associate/Vice President- Semiconductors | New York, NY | 5+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Equity Research Associate- Consumer | New York, NY | 2+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Equity Research Associate- Entry Level | Cleveland, OH | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/entry-level/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Market Research Associate- Entry Level | Cleveland, OH | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/entry-level/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Research Intern- Summer 2027 | Cleveland, OH | Summer 2027 |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Buy Side Equity Research Analyst - Technology Sector | Milwaukee, WI | 0-2 yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/entry-level/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Equity Research Associate | New York, NY | 2+ yrs (est.) |  | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Equity Analyst, Industrials & Utilities | Minneapolis, MN +3 | 7+ yrs | $158K-$237K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
-| *New* | Equity Analyst, Energy & Materials | Minneapolis, MN +3 | 7+ yrs | $158K-$237K | 2026-12-22 | [Opens Dec 25](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Wolfe Research | Equity Research Senior Associate/Vice President- Semiconductors | New York, NY | 5+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/wolfe-research-equity-research-senior-associate-vice-president-semiconductors-9aed61f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Wolfe Research | Equity Research Associate- Consumer | New York, NY | 2+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/wolfe-research-equity-research-associate-consumer-9b2d668?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Cleveland Research | Equity Research Associate- Entry Level | Cleveland, OH | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/cleveland-research-equity-research-associate-entry-level-3ec2df0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Cleveland Research | Market Research Associate- Entry Level | Cleveland, OH | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/cleveland-research-market-research-associate-entry-level-5bd48b9?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Cleveland Research | Research Intern- Summer 2027 | Cleveland, OH | Summer 2027 |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/cleveland-research-research-intern-summer-2027-521a126?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Silvercrest Asset Management | Buy Side Equity Research Analyst - Technology Sector | Milwaukee, WI | 0-2 yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/silvercrest-asset-management-buy-side-equity-research-analyst-technology-sector-a551dec?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| Maxim Group | Equity Research Associate | New York, NY | 2+ yrs (est.) |  | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/maxim-group-equity-research-associate-3a4ffcd?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Analyst, Industrials & Utilities | Minneapolis, MN +3 | 7+ yrs | $158K-$237K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/columbia-threadneedle-equity-analyst-industrials-utilities-987cbf0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
+| [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Analyst, Energy & Materials | Minneapolis, MN +3 | 7+ yrs | $158K-$237K | 2026-12-22 | [Apply](https://www.bellavego.com/jobs/columbia-threadneedle-equity-analyst-energy-materials-e197adc?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2027 Summer Intern Equity Research (Buy Side) Chicago | Chicago, IL | Summer 2027 |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Senior Associate, Biotechnology & Pharma | New York, NY | 3+ yrs (est.) |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-senior-associate-biotechnology-pharma-525490f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
 | [Citigroup](https://www.bellavego.com/firms/citigroup?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | Equity Research Analyst, Retail, Broadlines & Hardlines, Vice President | New York, NY | 5+ yrs (est.) |  | 2026-12-21 | [Apply](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-retail-broadlines-hardlines-vice-president-86522d0?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) |
@@ -111,6 +109,7 @@ Jump to: [Closing soonest](#closing-soonest)
 |---|---|---|
 | Dec 31, 2026 | MFS Investment Management | 1 |
 | Jan 8, 2027 | [CIBC](https://www.bellavego.com/firms/cibc?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 1 |
+| Jan 31, 2027 | [Columbia Threadneedle](https://www.bellavego.com/firms/columbia-threadneedle?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs) | 2 |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs).
 
