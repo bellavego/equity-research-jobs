@@ -2,7 +2,7 @@
 
 Equity research associate and analyst roles at banks, brokers and independent research shops.
 
-**97 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 28, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
+**97 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (58)](#2-5-years-58) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9)
 
