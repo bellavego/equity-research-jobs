@@ -2,11 +2,9 @@
 
 Equity research associate and analyst roles at banks, brokers and independent research shops.
 
-**99 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
+**99 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (60)](#2-5-years-60) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-account). 1 on this list is that new today: [see the title](#new-in-the-last-3-days-1).
 
 **Closing in the next 14 days (3 jobs)**
 
@@ -14,6 +12,8 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19
 - **Dec 31** · [2028 Global Markets Summer Associate, Equity Research](https://www.bellavego.com/jobs/rbc-capital-markets-2028-global-markets-summer-associate-equity-research-3dee0ef?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-closing) · RBC Capital Markets · New York, NY
 - **Jan 8** · [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-closing) · CIBC · Chicago, IL
 - [More closing dates](#more-closing-dates)
+
+Jump to: [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (60)](#2-5-years-60) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Newest free jobs**
 
@@ -23,15 +23,13 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19
 - [Equity Research Analyst, Food Products & Producers](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-food-products-producers-b948804?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Citigroup · New York, NY · posted Dec 21
 - [2027 Summer Internship - Fundamental Researcher, Canvas](https://www.bellavego.com/jobs/point72-2027-summer-internship-fundamental-researcher-canvas-fede51f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Point72 · New York, NY · posted Dec 18
 
-**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
-
 **Closest lists:** [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
 **101 open postings from 42 employers on our board** (100 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Citigroup (16), Barclays (5), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4). 48 postings state pay and 5 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/equity-research-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/equity-research-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -199,4 +197,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/equity-research-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/equity-research-jobs/issues/new).
