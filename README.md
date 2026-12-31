@@ -4,6 +4,8 @@ Equity research associate and analyst roles at banks, brokers and independent re
 
 **98 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
 
+**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
+
 Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (59)](#2-5-years-59) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 14 days (3 jobs)**
@@ -21,7 +23,7 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19
 - [Equity Research Analyst, Food Products & Producers](https://www.bellavego.com/jobs/citigroup-equity-research-analyst-food-products-producers-b948804?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Citigroup · New York, NY · posted Dec 21
 - [2027 Summer Internship - Fundamental Researcher, Canvas](https://www.bellavego.com/jobs/point72-2027-summer-internship-fundamental-researcher-canvas-fede51f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Point72 · New York, NY · posted Dec 18
 
-**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+**A free account opens 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-new) or [the titles below](#new-in-the-last-3-days-1). Sign in with Google, no card.
 
 **Closest lists:** [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
@@ -159,11 +161,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 ## New in the last 3 days (1)
 
-These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.new-trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+These are the newest roles on our board. The employer shows here on the date given. Members see it now, with the link to apply: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.new-trial) with a Google account, no card.
 
 | Role | Location | Link |
 |---|---|---|
-| Equity Research Analyst/ Associate - Medical Technology & Devices | New York, NY | [Opens Dec 31](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked) · [Free trial](https://www.bellavego.com/sign-up?role=7a788f7&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked-trial) |
+| Equity Research Analyst/ Associate - Medical Technology & Devices | New York, NY | [Opens Dec 31](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7a788f7&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked-trial) |
 
 ## How to read this list
 
@@ -177,7 +179,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.calendar) for Google, Apple or Outlook.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.answers).
 
-Membership adds the newest roles and up to two emails a day with roles that fit you: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.trial), then $17 a month. Card needed; cancel before day 7 and you pay nothing.
+Membership adds the newest roles and up to two emails a day with roles that fit you: [join free](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.trial) with a Google account, no card.
 
 ## Related lists
 
