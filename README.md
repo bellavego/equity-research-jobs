@@ -2,11 +2,11 @@
 
 Equity research associate and analyst roles at banks, brokers and independent research shops.
 
-**98 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
+**99 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/finance/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-search).
 
 **Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
 
-Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (59)](#2-5-years-59) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19)](#first-jobs-0-2-years-19) · [Internships and summer programs (11)](#internships-and-summer-programs-11) · [2-5 years (60)](#2-5-years-60) · [6+ years and senior titles (9)](#6-years-and-senior-titles-9) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
 
 **Closing in the next 14 days (3 jobs)**
 
@@ -27,9 +27,9 @@ Jump to: [More closing dates](#more-closing-dates) · [First jobs, 0-2 years (19
 
 **Closest lists:** [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**100 open postings from 42 employers on our board** (99 different jobs; some are posted once per office).
+**101 open postings from 42 employers on our board** (100 different jobs; some are posted once per office).
 
-**Employers with the most open roles:** Citigroup (16), Barclays (5), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4). 47 postings state pay and 5 state a closing date.
+**Employers with the most open roles:** Citigroup (16), Barclays (5), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4). 48 postings state pay and 5 state a closing date.
 
 **Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/equity-research-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
@@ -81,10 +81,11 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Harris Associates](https://www.bellavego.com/firms/harris-associates?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.firm) | [2028 Summer Equity Research Internship](https://www.bellavego.com/jobs/harris-associates-2028-summer-equity-research-internship-6964e4f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | Chicago, IL | Summer 2028 | $100K | Oct 6 | [Apply](https://www.bellavego.com/jobs/harris-associates-2028-summer-equity-research-internship-6964e4f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply) |
 | [D.A. Davidson](https://www.bellavego.com/firms/d-a-davidson?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.firm) | [Class of 2028 Equity Capital Markets Research Intern](https://www.bellavego.com/jobs/d-a-davidson-class-of-2028-equity-capital-markets-research-intern-3c2ae36?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | New York, NY | Summer 2027 |  | Aug 27 | [Apply](https://www.bellavego.com/jobs/d-a-davidson-class-of-2028-equity-capital-markets-research-intern-3c2ae36?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply) |
 
-## 2-5 years (59)
+## 2-5 years (60)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
 |---|---|---|---|---|---|---|
+| [Bank of America](https://www.bellavego.com/firms/bank-of-america?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.firm) | [Equity Research Analyst/ Associate - Medical Technology & Devices](https://www.bellavego.com/jobs/bank-of-america-equity-research-analyst-associate-medical-technology-devices-7a788f7?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | New York, NY | 2+ yrs | $110K-$175K | Dec 28 | [Apply](https://www.bellavego.com/jobs/bank-of-america-equity-research-analyst-associate-medical-technology-devices-7a788f7?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply) |
 | [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.firm) | [Equity Research Biopharmaceuticals VP](https://www.bellavego.com/jobs/barclays-equity-research-biopharmaceuticals-vp-87cb463?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | New York, NY | 5+ yrs (est.) | $225K | Dec 24 | [Apply](https://www.bellavego.com/jobs/barclays-equity-research-biopharmaceuticals-vp-87cb463?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply-city) · [2](https://www.bellavego.com/jobs/barclays-equity-research-biopharmaceuticals-vp-b28efe6?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply-city) |
 | [Barclays](https://www.bellavego.com/firms/barclays?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.firm) | [Equity Research Biotech, AVP](https://www.bellavego.com/jobs/barclays-equity-research-biotech-avp-ec5ed39?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | New York, NY | 5+ yrs (est.) | $175K | Dec 23 | [Apply](https://www.bellavego.com/jobs/barclays-equity-research-biotech-avp-ec5ed39?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply) |
 | Wolfe Research | [Equity Research Senior Associate/Vice President- Semiconductors](https://www.bellavego.com/jobs/wolfe-research-equity-research-senior-associate-vice-president-semiconductors-9aed61f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.role) | New York, NY | 3+ yrs | $120K-$165K | Dec 22 | [Apply](https://www.bellavego.com/jobs/wolfe-research-equity-research-senior-associate-vice-president-semiconductors-9aed61f?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.apply) |
@@ -165,7 +166,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 
 | Role | Location | Link |
 |---|---|---|
-| Equity Research Analyst/ Associate - Medical Technology & Devices | New York, NY | [Opens Dec 31](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=7a788f7&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked-trial) |
+| Analyst/Associate - ABS Research Associate | New York, NY | [Opens Jan 2](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=808d6dd&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked-trial) |
 
 ## How to read this list
 
