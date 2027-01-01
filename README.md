@@ -23,12 +23,6 @@ Jump to: [First jobs, 0-2 years (18)](#first-jobs-0-2-years-18) · [Internships 
 
 **Closest lists:** [Summer 2027 Asset Management and Equity Research Internships](https://github.com/bellavego/summer-2027-asset-management-internships) · [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2027-private-equity-internships) · [Asset Management and Private Markets Jobs](https://github.com/bellavego/asset-management-jobs) · [New Grad Finance Jobs 2027 and Entry-Level Finance Jobs](https://github.com/bellavego/finance-new-grad-2027)
 
-**101 open postings from 42 employers on our board** (100 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Citigroup (16), Barclays (5), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4). 48 postings state pay and 3 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/equity-research-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
-
 ## First jobs, 0-2 years (18)
 
 | Employer | Role | Location | Level | Pay per year | Posted | Link |
@@ -155,6 +149,14 @@ These are the newest roles on our board. The employer shows here on the date giv
 | Role | Location | Link |
 |---|---|---|
 | Analyst/Associate - ABS Research Associate | New York, NY | [Opens Jan 2](https://www.bellavego.com/finance/experienced/equity-research?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=808d6dd&utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.locked-trial) |
+
+## This list in numbers
+
+**101 open postings from 42 employers on our board** (100 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Citigroup (16), Barclays (5), Morgan Stanley (5), TD Securities (5), William Blair (5), Piper Sandler (4). 48 postings state pay and 3 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/equity-research-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
