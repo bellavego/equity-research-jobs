@@ -14,6 +14,8 @@ Equity research associate and analyst roles at banks, brokers and independent re
 - [Equity Research Analyst/ Associate - Medical Technology & Devices](https://www.bellavego.com/jobs/bank-of-america-equity-research-analyst-associate-medical-technology-devices-7a788f7?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Bank of America · New York, NY · 2+ yrs · $110K-$175K a year · posted Dec 28
 - [Equity Research Associate- Consumer](https://www.bellavego.com/jobs/wolfe-research-equity-research-associate-consumer-9b2d668?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-free) · Wolfe Research · New York, NY · 2+ yrs (est.) · $95K-$115K a year · posted Dec 22
 
+**In college?** Class of 2029: [summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships). Class of 2028: [summer 2027 internships](https://github.com/bellavego/summer-2027-asset-management-internships). Class of 2027: [first jobs](https://github.com/bellavego/finance-new-grad-2027).
+
 **Closing in the next 60 days (3 jobs)**
 
 - **Jan 8** · [2027 Summer Intern Equity Research (Buy Side) Chicago](https://www.bellavego.com/jobs/cibc-2027-summer-intern-equity-research-buy-side-chicago-a7beeb1?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.top-closing) · CIBC · Chicago, IL · Summer 2027
@@ -176,6 +178,7 @@ These are the newest roles on our board. The employer shows here on the date giv
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.sheet)).
+- [Finance interview questions](https://github.com/bellavego/finance-interview-questions): practice questions with worked answers, by topic.
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=equity-research-jobs&utm_content=equity-research-jobs.answers).
 
